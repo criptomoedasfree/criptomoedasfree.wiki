@@ -1,4 +1,5 @@
 Dash
+CriptoMoedas-URL:tese#Dash
 CriptoMoedas-URL:https://dash-faucet.com/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Dash
 
 BitCoin
