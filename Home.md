@@ -1,5 +1,4 @@
 Dash
-CriptoMoedas-URL:teste#Delete
 CriptoMoedas-URL:https://dash-faucet.com/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Dash
 
 BitCoin
