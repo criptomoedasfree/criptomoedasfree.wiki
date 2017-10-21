@@ -1,3 +1,6 @@
+Blackcoin
+CriptoMoedas-URL:https://blackcoinfaucet.com/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#Blackcoin
+
 BitCoinCash
 CriptoMoedas-URL:https://coinwhip.com/faucet/bitcoin-cash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#BitcoinCash
 CriptoMoedas-URL:http://getfree.co.in/bcash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#BitcoinCash
