@@ -1,3 +1,6 @@
+PrimeCoin
+CriptoMoedas-URL:https://xpm-faucet.com/?r=AGFo5qt8ZA4wr1gmv7czu1GxVeeZUKQDmb#PrimeCoin
+
 Blackcoin
 CriptoMoedas-URL:https://fadetoblk.space/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
 CriptoMoedas-URL:https://blackcoinfaucet.com/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
