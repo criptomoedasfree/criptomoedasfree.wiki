@@ -1,5 +1,7 @@
-Dash
+BitCoinCash
+CriptoMoedas-URL:https://coinwhip.com/faucet/bitcoin-cash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#BitCoinCash
 
+Dash
 CriptoMoedas-URL:http://freesatoshisfh.us/dash/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Dash
 CriptoMoedas-URL:https://dash-faucet.com/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Dash
 
