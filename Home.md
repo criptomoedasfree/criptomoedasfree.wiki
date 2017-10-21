@@ -7,9 +7,9 @@ CriptoMoedas-URL:https://blackcoinfaucet.com/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1
 CriptoMoedas-URL:http://pentafaucet.com/blackcoin/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
 
 BitCoinCash
-CriptoMoedas-URL:https://coinwhip.com/faucet/bitcoin-cash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#BitcoinCash
-CriptoMoedas-URL:http://getfree.co.in/bcash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#BitCoinCash
-CriptoMoedas-URL:http://bigbtc.win/cash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#BitCoinCash
+CriptoMoedas-URL:https://coinwhip.com/faucet/bitcoin-cash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#Delete
+CriptoMoedas-URL:http://getfree.co.in/bcash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#Delete
+CriptoMoedas-URL:http://bigbtc.win/cash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#Delete
 
 
 
