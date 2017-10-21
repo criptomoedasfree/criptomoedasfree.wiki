@@ -1,5 +1,5 @@
 PrimeCoin
-CriptoMoedas-URL:https://xpm-faucet.com/?r=AGFo5qt8ZA4wr1gmv7czu1GxVeeZUKQDmb#Primecoin
+CriptoMoedas-URL:https://xpm-faucet.com/?r=AGFo5qt8ZA4wr1gmv7czu1GxVeeZUKQDmb#PrimeCoin
 
 Blackcoin
 CriptoMoedas-URL:https://fadetoblk.space/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
@@ -8,8 +8,8 @@ CriptoMoedas-URL:http://pentafaucet.com/blackcoin/?r=BG519iGEoAFPe9G23S4PfJU7aVi
 
 BitCoinCash
 CriptoMoedas-URL:https://coinwhip.com/faucet/bitcoin-cash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#BitcoinCash
-CriptoMoedas-URL:http://getfree.co.in/bcash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#BitcoinCash
-CriptoMoedas-URL:http://bigbtc.win/cash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#BitcoinCash
+CriptoMoedas-URL:http://getfree.co.in/bcash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#BitCoinCash
+CriptoMoedas-URL:http://bigbtc.win/cash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#BitCoinCash
 
 
 
