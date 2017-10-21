@@ -1,4 +1,5 @@
 Blackcoin
+CriptoMoedas-URL:https://fadetoblk.space/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
 CriptoMoedas-URL:https://blackcoinfaucet.com/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
 
 BitCoinCash
