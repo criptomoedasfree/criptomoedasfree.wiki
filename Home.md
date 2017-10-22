@@ -1,3 +1,5 @@
+Peercoin
+CriptoMoedas-URL:https://ppc-faucet.com/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#PeerCoin
 
 PrimeCoin
 
