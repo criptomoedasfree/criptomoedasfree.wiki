@@ -14,6 +14,13 @@ Blackcoin
 CriptoMoedas-URL:https://fadetoblk.space/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
 CriptoMoedas-URL:https://blackcoinfaucet.com/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
 CriptoMoedas-URL:http://pentafaucet.com/blackcoin/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
+CriptoMoedas-URL:https://bagi.co.in/blackcoin/?ref=25086#BlackCoin
+CriptoMoedas-URL:http://freebitcoin.win/blk/?ref=6397#BlackCoin
+CriptoMoedas-URL:http://queenfaucet.website/blk/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
+CriptoMoedas-URL:http://btcinbtc.com/blackcoin/?ref=29054#BlackCoin
+CriptoMoedas-URL:Link: http://hamsab.net/blackcoin/?ref=36508#BlackCoin
+
+ 
 
 BitCoinCash
 CriptoMoedas-URL:https://coinwhip.com/faucet/bitcoin-cash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#Cash
@@ -25,6 +32,11 @@ CriptoMoedas-URL:http://bigbtc.win/cash/?r=1HhsiJYKcRTjxymS3gJAGWhBw9XJU13bHJ#Ca
 Dash
 CriptoMoedas-URL:http://freesatoshisfh.us/dash/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Dash
 CriptoMoedas-URL:https://dash-faucet.com/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Dash
+CriptoMoedas-URL:https://bagi.co.in/dashcoin/?ref=29060#Dash
+CriptoMoedas-URL:http://rektcoins.pw/DASH/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Dash
+CriptoMoedas-URL:http://cryptorotator.cf/dashcoin/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Dash
+CriptoMoedas-URL:https://www.aalyafaucet.com/dash/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Dash
+
 
 BitCoin
 CriptoMoedas-URL:https://bitlucky.io/ref/17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin 
