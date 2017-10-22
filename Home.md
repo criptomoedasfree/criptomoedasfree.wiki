@@ -1,5 +1,7 @@
 
 PrimeCoin
+
+CriptoMoedas-URL:http://getfree.co.in/primecoin/?r=AGFo5qt8ZA4wr1gmv7czu1GxVeeZUKQDmb#PrimeCoin
 CriptoMoedas-URL:https://xpm-faucet.com/?r=AGFo5qt8ZA4wr1gmv7czu1GxVeeZUKQDmb#PrimeCoin
 
 Blackcoin
