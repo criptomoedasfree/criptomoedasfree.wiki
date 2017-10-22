@@ -34,6 +34,7 @@ CriptoMoedas-URL:http://coinfree.xyz/?r=17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoi
 CriptoMoedas-URL:http://dailyfreebits.com/?id=48506095#BitCoin
 CriptoMoedas-URL:https://btcforclicks.io/ref/17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin
 CriptoMoedas-URL:https://bitgolden.io/ref/17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin
+CriptoMoedas-URL:http://welovefaucets.com/free-bitcoin-1/?ref=17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin
 
 Ethereum
 CriptoMoedas-URL:http://www.bitcoin-s.com/ethereum/?r=0xe1165caf3c4b5e59d6830d451f7a3b47183d1e0c#Ethereum
