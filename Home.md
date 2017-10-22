@@ -6,9 +6,13 @@ CriptoMoedas-URL:http://freesatoshisfh.us/peercoin/?r=PLM9hrPELzoxZ4Ku2QmDdedGEy
 
 
 PrimeCoin
-
 CriptoMoedas-URL:http://getfree.co.in/primecoin/?r=AGFo5qt8ZA4wr1gmv7czu1GxVeeZUKQDmb#PrimeCoin
 CriptoMoedas-URL:https://xpm-faucet.com/?r=AGFo5qt8ZA4wr1gmv7czu1GxVeeZUKQDmb#PrimeCoin
+CriptoMoedas-URL:http://freebitcoin.win/xpm/?ref=2728#PrimeCoin
+CriptoMoedas-URL:https://bagi.co.in/primecoin/?ref=12159#PrimeCoin
+CriptoMoedas-URL:Link: http://btcinbtc.com/primecoin/?ref=8518#PrimeCoin
+CriptoMoedas-URL:http://rektcoins.pw/Primecoin/?r=AGFo5qt8ZA4wr1gmv7czu1GxVeeZUKQDmb#PrimeCoin
+CriptoMoedas-URL:http://primecoin.dinoving.com/?r=AGFo5qt8ZA4wr1gmv7czu1GxVeeZUKQDmb#PrimeCoin
 
 Blackcoin
 CriptoMoedas-URL:https://fadetoblk.space/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
