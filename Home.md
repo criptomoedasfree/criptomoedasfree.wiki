@@ -1,6 +1,9 @@
 Peercoin
 CriptoMoedas-URL:http://getdogecoinsfaucet.us/peercoin1/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#PeerCoin
 CriptoMoedas-URL:https://ppc-faucet.com/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#PeerCoin
+CriptoMoedas-URL:https://bagi.co.in/peercoin/?ref=18305#PeerCoin
+CriptoMoedas-URL:http://freesatoshisfh.us/peercoin/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#PeerCoin
+
 
 PrimeCoin
 
