@@ -19,12 +19,12 @@ CriptoMoedas-URL:http://rektcoins.pw/Primecoin/?r=AGFo5qt8ZA4wr1gmv7czu1GxVeeZUK
 CriptoMoedas-URL:http://primecoin.dinoving.com/?r=AGFo5qt8ZA4wr1gmv7czu1GxVeeZUKQDmb#PrimeCoin
 
 Blackcoin
-CriptoMoedas-URL:https://fadetoblk.space/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
+CriptoMoedas-URL:https://fadetoblk.space/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#Delete
 CriptoMoedas-URL:https://blackcoinfaucet.com/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
 CriptoMoedas-URL:http://pentafaucet.com/blackcoin/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
 CriptoMoedas-URL:https://bagi.co.in/blackcoin/?ref=25086#BlackCoin
-CriptoMoedas-URL:http://freebitcoin.win/blk/?ref=6397#BlackCoin
-CriptoMoedas-URL:http://queenfaucet.website/blk/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#BlackCoin
+CriptoMoedas-URL:http://freebitcoin.win/blk/?ref=6397#Delete
+CriptoMoedas-URL:http://queenfaucet.website/blk/?r=BG519iGEoAFPe9G23S4PfJU7aViHN5K1pF#Delete
 CriptoMoedas-URL:http://btcinbtc.com/blackcoin/?ref=29054#BlackCoin
 CriptoMoedas-URL:Link: http://hamsab.net/blackcoin/?ref=36508#BlackCoin
 
