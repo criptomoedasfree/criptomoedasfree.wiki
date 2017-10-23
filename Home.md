@@ -57,7 +57,7 @@ CriptoMoedas-URL:https://bitgolden.io/ref/17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitC
 CriptoMoedas-URL:http://welovefaucets.com/free-bitcoin-1/?ref=17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin
 
 Ethereum
-CriptoMoedas-URL:http://www.bitcoin-s.com/ethereum/?r=0xe1165caf3c4b5e59d6830d451f7a3b47183d1e0c#Ethereum
+CriptoMoedas-URL:http://www.bitcoin-s.com/ethereum/?r=0xe1165caf3c4b5e59d6830d451f7a3b47183d1e0c#Delete
 CriptoMoedas-URL:https://www.aalyafaucet.com/eth/?r=0xe1165caf3c4b5e59d6830d451f7a3b47183d1e0c#Ethereum
 CriptoMoedas-URL:http://freesatoshisfh.us/ether/?ref=14898#Ethereum
 CriptoMoedas-URL:https://ethereum-faucet.org/?r=0xe1165caf3c4b5e59d6830d451f7a3b47183d1e0c#Ethereum
