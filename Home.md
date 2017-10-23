@@ -77,10 +77,10 @@ CriptoMoedas-URL:http://dogeforfree.info/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#D
 CriptoMoedas-URL:https://247cryptonews.com/DOGEFaucet/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#DogeCoin
 CriptoMoedas-URL:http://noticrypto.website/dogecoin/?ref=6737#DogeCoin
 CriptoMoedas-URL:https://doge-faucet.com/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#DogeCoin
-CriptoMoedas-URL:http://rektsocoins.pw/DOGE/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#DogeCoin
+CriptoMoedas-URL:http://rektsocoins.pw/DOGE/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#Delete
 CriptoMoedas-URL:http://freesatoshisfh.us/doge/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#DogeCoin
 CriptoMoedas-URL:http://cryptofun.space/doge/?ref=1605#DogeCoin
 CriptoMoedas-URL:http://spacefaucet.xyz/dogecoin/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#DogeCoin
-CriptoMoedas-URL:http://dogecoin.coinrotation.com/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#DogeCoin
+CriptoMoedas-URL:http://dogecoin.coinrotation.com/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#Delete
 
  
