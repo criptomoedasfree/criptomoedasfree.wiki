@@ -3,8 +3,8 @@ CriptoMoedas-URL:http://getdogecoinsfaucet.us/peercoin1/?r=PLM9hrPELzoxZ4Ku2QmDd
 CriptoMoedas-URL:https://ppc-faucet.com/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#PeerCoin
 CriptoMoedas-URL:https://bagi.co.in/peercoin/?ref=18305#PeerCoin
 CriptoMoedas-URL:http://freesatoshisfh.us/peercoin/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#PeerCoin
-CriptoMoedas-URL:http://queenfaucet.website/ppc/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#PeerCoin
-CriptoMoedas-URL:http://rektcoins.pw/Peercoin/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#PeerCoin
+CriptoMoedas-URL:http://queenfaucet.website/ppc/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#Delete
+CriptoMoedas-URL:http://rektcoins.pw/Peercoin/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#Delete
 
 
 
