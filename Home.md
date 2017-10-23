@@ -42,7 +42,7 @@ CriptoMoedas-URL:http://freesatoshisfh.us/dash/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVr
 CriptoMoedas-URL:https://dash-faucet.com/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Dash
 CriptoMoedas-URL:https://bagi.co.in/dashcoin/?ref=29060#Dash
 CriptoMoedas-URL:http://rektcoins.pw/DASH/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Delete
-CriptoMoedas-URL:http://cryptorotator.cf/dashcoin/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Dash
+CriptoMoedas-URL:http://cryptorotator.cf/dashcoin/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Delete
 CriptoMoedas-URL:https://www.aalyafaucet.com/dash/?r=XfcP3VYZffzF2qkGYcx46nrxyJUaVrPKe3#Dash
 
 
