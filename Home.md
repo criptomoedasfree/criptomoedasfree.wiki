@@ -97,5 +97,5 @@ CriptoMoedas-URL:http://cryptofun.space/doge/?ref=1605#DogeCoin
 CriptoMoedas-URL:http://spacefaucet.xyz/dogecoin/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#DogeCoin
 CriptoMoedas-URL:http://dogecoin.coinrotation.com/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#Delete
 CriptoMoedas-URL:http://bagi.co.in/dogecoin/?ref=75810#DogeCoin
-CriptoMoedas-URL:http://pentafaucet.com/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#DogeCoin
+CriptoMoedas-URL:http://pentafaucet.com/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#Delete
 CriptoMoedas-URL:http://freebitcoin.win/doge/?ref=10075#DogeCoin
