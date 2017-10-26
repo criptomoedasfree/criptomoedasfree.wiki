@@ -51,6 +51,7 @@ CriptoMoedas-URL:http://bagi.co.in/dashcoin/?ref=29060#Dash
 CriptoMoedas-URL:http://freebitcoin.win/dash/?ref=6191#Dash
 
 BitCoin
+CriptoMoedas-URL:http://kryptomachine.com/?i=145380#BitCoin 
 CriptoMoedas-URL:https://bitlucky.io/ref/17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin 
 CriptoMoedas-URL:http://faucet-claimers.co/?r=17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin
 CriptoMoedas-URL:http://onewayfaucet.us/?r=17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin
