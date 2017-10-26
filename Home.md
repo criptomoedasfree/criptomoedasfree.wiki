@@ -87,7 +87,7 @@ CriptoMoedas-URL:http://freebitcoin.win/ltc/?ref=10222#LiteCoin
 
 DogeCoin
 CriptoMoedas-URL:https://www.mbahshondong.com/DOGE/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#DogeCoin
-CriptoMoedas-URL:http://dogeforfree.info/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#DogeCoin
+CriptoMoedas-URL:http://dogeforfree.info/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#Delete
 CriptoMoedas-URL:https://247cryptonews.com/DOGEFaucet/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#DogeCoin
 CriptoMoedas-URL:http://noticrypto.website/dogecoin/?ref=6737#DogeCoin
 CriptoMoedas-URL:https://doge-faucet.com/?r=DLeSehggixj4q3pHQVR357iH26ScYJR26Q#DogeCoin
