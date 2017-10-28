@@ -5,7 +5,7 @@ CriptoMoedas-URL:https://bagi.co.in/peercoin/?ref=18305#PeerCoin
 CriptoMoedas-URL:http://freesatoshisfh.us/peercoin/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#PeerCoin
 CriptoMoedas-URL:http://queenfaucet.website/ppc/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#Delete
 CriptoMoedas-URL:http://rektcoins.pw/Peercoin/?r=PLM9hrPELzoxZ4Ku2QmDdedGEyQcUWuu2i#Delete
-CriptoMoedas-URL:http://bagi.co.in/peercoin/?ref=18305#PeerCoin
+CriptoMoedas-URL:http://bagi.co.in/peercoin/?ref=18305#Delete
 CriptoMoedas-URL:http://freebitcoin.win/ppc/?ref=4011#PeerCoin
 
 PrimeCoin
