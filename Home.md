@@ -56,7 +56,7 @@ CriptoMoedas-URL:http://elenafaucets.com/freebitcoin02/?ref=17J8TjM66y5WkdHAHPn3
 CriptoMoedas-URL:http://elenafaucets.com/freebitcoin03/?ref=17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin
 CriptoMoedas-URL:http://elenafaucets.com/freebitcoin04/?ref=17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin
 
-CriptoMoedas-URL:http://kryptomachine.com/?i=145380#BitCoin
+CriptoMoedas-URL:http://kryptomachine.com/?i=145380#Delete
 CriptoMoedas-URL:https://bitlucky.io/ref/17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin 
 CriptoMoedas-URL:http://faucet-claimers.co/?r=17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin
 CriptoMoedas-URL:http://onewayfaucet.us/?r=17J8TjM66y5WkdHAHPn34Jc26DsWAir2Q#BitCoin
